@@ -8,7 +8,7 @@
 
 export const profile = {
   nome: "Vítor Pereira Dias",
-  titulo: "Analista de TI & Redes — em transição para Desenvolvimento",
+  titulo: "Analista de Redes & Cyber Segurança (Blue Team) | Especialista em Infraestrutura e Automação",
   local: "Goiânia, Goiás · Brasil",
   email: "vtpdias@gmail.com",
   telefone: "+55 (62) 99652-4946",
@@ -16,13 +16,11 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/vitor-pereira-dias-a26b0627b/",
   // Frase de impacto que aparece grande no topo:
   manchete:
-    "10 anos resolvendo TI de ponta a ponta — de redes e servidores a código. Agora focado em resolver problemas utilizando I.A.",
+    "Analista de Redes & Cyber Segurança (Blue Team) | Especialista em Infraestrutura e Automação",
 };
 
 export const sobre = [
-  "Comecei aos 14 anos e nunca parei: foram cerca de 10 anos atuando como Analista de TI, passando por praticamente tudo — suporte, manutenção, redes, servidores, sistemas de segurança, banco de dados e melhoria de processos.",
-  "Hoje sou Analista de Redes no Tribunal Regional Eleitoral de Goiás (TRE-GO), trabalhando com Active Directory, VPNs e CheckPoint para as Zonas Eleitorais. Em paralelo, estudo Engenharia da Computação na PUC-GO (7º período) e fui monitor de Algoritmos.",
-  "Essa base sólida de infraestrutura é o que me diferencia como desenvolvedor: entendo a stack de cima a baixo. Minha transição para o desenvolvimento é ativa e comprovada pelos projetos abaixo — principalmente com Java/Spring e React.",
+  "Com mais de 10 anos de experiência resolvendo desafios complexos de infraestrutura de TI, hoje concentro minha carreira na proteção de ambientes corporativos e administração de redes (Blue Team). Atualmente gerencio firewalls CheckPoint, servidores Proxy e Active Directory. Meu grande diferencial é unir a base sólida de suporte com conhecimentos em Python, automação (n8n) e Inteligência Artificial para otimizar a segurança.",
 ];
 
 // ----------------------------------------------------------------------------
@@ -94,20 +92,20 @@ export interface GrupoSkill {
 
 export const skills: GrupoSkill[] = [
   {
-    categoria: "Desenvolvimento",
-    itens: ["Java", "Spring Boot", "Python", "JavaScript", "Node.js", "C++", "React", "TypeScript", "Next.js", "HTML", "CSS", "POO"],
+    categoria: "Redes & Segurança",
+    itens: ["CheckPoint", "Active Directory", "VPN", "Proxy", "Firewall", "Servidores", "DUO Mobile", "GLPI"],
   },
   {
-    categoria: "Infraestrutura & Redes",
-    itens: ["Active Directory", "VPN", "CheckPoint", "Firewall", "Servidores", "GLPI", "DUO Mobile", "Terraform", "Node-RED"],
+    categoria: "Automação & Inteligência",
+    itens: ["Python", "n8n", "IA Generativa", "Node.js", "Node-RED", "Power Automate"],
   },
   {
-    categoria: "Dados",
-    itens: ["SQL", "PostgreSQL", "Supabase", "Oracle Developer", "BrModelo"],
+    categoria: "Sistemas",
+    itens: ["Linux", "Docker", "Terraform", "Git", "GitHub"],
   },
   {
-    categoria: "Ferramentas & Processos",
-    itens: ["Git", "GitHub", "Docker", "Power BI", "Power Apps", "Power Automate", "Kanban", "N8N"],
+    categoria: "Dados & Processos",
+    itens: ["SQL", "PostgreSQL", "Oracle Developer", "Power BI", "Power Apps", "Kanban"],
   },
 ];
 
@@ -125,6 +123,7 @@ export interface Projeto {
 }
 
 export const projetos: Projeto[] = [
+  /*
   {
     nome: "Sistema de Barbearia (Full-stack)",
     resumo:
@@ -159,6 +158,7 @@ export const projetos: Projeto[] = [
       { label: "Repositório", url: "https://github.com/Varpei/Plataforma-de-Questoes-FREELANCER" },
     ],
   },
+  */
 ];
 
 export const formacao = [

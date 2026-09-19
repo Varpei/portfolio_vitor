@@ -175,7 +175,7 @@ export default function App() {
         <div className="wrap">
           <p className="eyebrow" data-num="06">Contato</p>
           <h2 className="section-title">
-            Aberto a oportunidades em desenvolvimento de software.
+            Aberto a oportunidades em redes, cyber segurança e automação.
           </h2>
           <div className="contact-grid">
             <a href={`mailto:${profile.email}`}>{profile.email}</a>
