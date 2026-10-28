@@ -7,8 +7,8 @@
 // ============================================================================
 
 export const profile = {
-  nome: "Vítor Pereira Dias",
-  titulo: "Analista de Redes & Cyber Segurança (Blue Team) | Especialista em Infraestrutura e Automação",
+  nome: "Vitor Pereira Dias",
+  titulo: "Desenvolvedor de Software | IA, Automação & Cibersegurança | Engenharia da Computação",
   local: "Goiânia, Goiás · Brasil",
   email: "vtpdias@gmail.com",
   telefone: "+55 (62) 99652-4946",
@@ -16,11 +16,11 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/vitor-pereira-dias-a26b0627b/",
   // Frase de impacto que aparece grande no topo:
   manchete:
-    "Analista de Redes & Cyber Segurança (Blue Team) | Especialista em Infraestrutura e Automação",
+    "Desenvolvedor de Software | IA, Automação & Cibersegurança | Engenharia da Computação",
 };
 
 export const sobre = [
-  "Com mais de 10 anos de experiência resolvendo desafios complexos de infraestrutura de TI, hoje concentro minha carreira na proteção de ambientes corporativos e administração de redes (Blue Team). Atualmente gerencio firewalls CheckPoint, servidores Proxy e Active Directory. Meu grande diferencial é unir a base sólida de suporte com conhecimentos em Python, automação (n8n) e Inteligência Artificial para otimizar a segurança.",
+  "Graduando em Engenharia da Computação e Técnico em Tecnologia da Informação e Comunicação (TIC), com experiência prática em desenvolvimento de software, infraestrutura de TI corporativa e suporte técnico. Atuo na construção de aplicações modernas, arquitetura de bancos de dados em nuvem e implementação de fluxos inteligentes utilizando Inteligência Artificial e ferramentas de automação. Minha base em redes, servidores e arquitetura de sistemas me permite projetar soluções completas que unem engenharia de software, automação de processos e Cibersegurança.",
 ];
 
 // ----------------------------------------------------------------------------
@@ -92,20 +92,44 @@ export interface GrupoSkill {
 
 export const skills: GrupoSkill[] = [
   {
-    categoria: "Redes & Segurança",
-    itens: ["CheckPoint", "Active Directory", "VPN", "Proxy", "Firewall", "Servidores", "DUO Mobile", "GLPI"],
+    categoria: "Linguagens & Dev",
+    itens: ["Python", "C", "C++", "Java", "JavaScript/TypeScript", "HTML5", "CSS3", "SQL", "Git", "GitHub"],
   },
   {
-    categoria: "Automação & Inteligência",
-    itens: ["Python", "n8n", "IA Generativa", "Node.js", "Node-RED", "Power Automate"],
+    categoria: "IA & Automação",
+    itens: ["n8n", "Claude API", "Google AI Studio", "Agentes de IA", "Automação de Workflows", "Bash", "PowerShell"],
   },
   {
-    categoria: "Sistemas",
-    itens: ["Linux", "Docker", "Terraform", "Git", "GitHub"],
+    categoria: "Cloud, Dados & Cibersegurança",
+    itens: ["Supabase", "PostgreSQL", "Linux", "Windows Server", "Redes TCP/IP", "Cibersegurança", "Docker"],
+  },
+];
+
+export interface Especialidade {
+  titulo: string;
+  descricao: string;
+}
+
+export const especialidades: Especialidade[] = [
+  {
+    titulo: "Desenvolvimento de Software & Cloud DB",
+    descricao:
+      "Criação de aplicações e sistemas utilizando Python, C, C++, Java e tecnologias Web, com arquitetura de bancos de dados em nuvem (Supabase / PostgreSQL) e integração de APIs REST.",
   },
   {
-    categoria: "Dados & Processos",
-    itens: ["SQL", "PostgreSQL", "Oracle Developer", "Power BI", "Power Apps", "Kanban"],
+    titulo: "Inteligência Artificial & Automação",
+    descricao:
+      "Desenvolvimento de agentes de IA, integração de LLMs via API (Claude API, Google AI Studio) e automação de workflows ponta a ponta utilizando n8n e scripts customizados.",
+  },
+  {
+    titulo: "Cibersegurança & Infraestrutura de TI",
+    descricao:
+      "Administração e segurança de redes (TCP/IP), diagnóstico de infraestrutura, gerenciamento de servidores (Linux/Windows), controle de acesso e aplicação de boas práticas de segurança da informação.",
+  },
+  {
+    titulo: "Engenharia da Computação & Baixo Nível",
+    descricao:
+      "Base sólida em arquitetura de computadores, sistemas embarcados, estruturas de dados e otimização de performance.",
   },
 ];
 
@@ -123,7 +147,6 @@ export interface Projeto {
 }
 
 export const projetos: Projeto[] = [
-  /*
   {
     nome: "Sistema de Barbearia (Full-stack)",
     resumo:
@@ -158,7 +181,6 @@ export const projetos: Projeto[] = [
       { label: "Repositório", url: "https://github.com/Varpei/Plataforma-de-Questoes-FREELANCER" },
     ],
   },
-  */
 ];
 
 export const formacao = [

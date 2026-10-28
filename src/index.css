@@ -172,6 +172,17 @@ h2.section-title {
 }
 .skill-tags span:hover { border-color: var(--accent-deep); color: var(--accent); }
 
+/* ====================== ESPECIALIDADES ====================== */
+.service-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+.service-card {
+  padding: 26px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--bg-soft);
+}
+.service-card h3 { font-family: var(--serif); font-size: 23px; margin-bottom: 12px; }
+.service-card p { color: var(--text-dim); }
+
 /* ====================== PROJETOS ====================== */
 .proj { display: grid; gap: 24px; }
 .proj-card {
@@ -203,6 +214,7 @@ h2.section-title {
   transition: border-color 0.2s;
 }
 .proj-links a:hover { border-color: var(--accent); }
+.projects-empty { color: var(--text-dim); }
 
 /* ====================== CONTATO / RODAPÉ ====================== */
 .contact h2 { max-width: 18ch; }
@@ -230,6 +242,6 @@ footer { padding: 40px 0 60px; border-top: 1px solid var(--line); color: var(--t
 @media (max-width: 760px) {
   body { font-size: 16px; }
   .exp-item { grid-template-columns: 1fr; gap: 12px; }
-  .skill-grid, .two-col { grid-template-columns: 1fr; gap: 32px; }
+  .skill-grid, .service-grid, .two-col { grid-template-columns: 1fr; gap: 32px; }
   section { padding: 72px 0; }
 }

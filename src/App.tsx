@@ -3,6 +3,7 @@ import {
   sobre,
   experiencias,
   skills,
+  especialidades,
   projetos,
   formacao,
   cursos,
@@ -104,12 +105,27 @@ export default function App() {
         </div>
       </section>
 
+      {/* ------------------------- ESPECIALIDADES ------------------------ */}
+      <section>
+        <div className="wrap">
+          <p className="eyebrow" data-num="04">Especialidades</p>
+          <div className="service-grid">
+            {especialidades.map((especialidade) => (
+              <article className="service-card" key={especialidade.titulo}>
+                <h3>{especialidade.titulo}</h3>
+                <p>{especialidade.descricao}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* ---------------------------- PROJETOS --------------------------- */}
       <section>
         <div className="wrap">
-          <p className="eyebrow" data-num="04">Projetos</p>
+          <p className="eyebrow" data-num="05">Projetos</p>
           <div className="proj">
-            {projetos.map((p) => (
+            {projetos.length > 0 ? projetos.map((p) => (
               <article className="proj-card" key={p.nome}>
                 <div className="proj-head">
                   <h3 className="proj-name">{p.nome}</h3>
@@ -137,7 +153,9 @@ export default function App() {
                   )}
                 </div>
               </article>
-            ))}
+            )) : (
+              <p className="projects-empty">Projetos em atualização. Em breve, novos trabalhos estarão disponíveis.</p>
+            )}
           </div>
         </div>
       </section>
@@ -145,7 +163,7 @@ export default function App() {
       {/* ------------------------ FORMAÇÃO & CURSOS ---------------------- */}
       <section>
         <div className="wrap">
-          <p className="eyebrow" data-num="05">Formação & Cursos</p>
+          <p className="eyebrow" data-num="06">Formação & Cursos</p>
           <div className="two-col">
             <div>
               <p className="mini-title">Formação</p>
@@ -173,7 +191,7 @@ export default function App() {
       {/* ---------------------------- CONTATO ---------------------------- */}
       <section className="contact">
         <div className="wrap">
-          <p className="eyebrow" data-num="06">Contato</p>
+          <p className="eyebrow" data-num="07">Contato</p>
           <h2 className="section-title">
             Aberto a oportunidades em redes, cyber segurança e automação.
           </h2>
