@@ -96,12 +96,16 @@ export const skills: GrupoSkill[] = [
     itens: ["Python", "C", "C++", "Java", "JavaScript/TypeScript", "HTML5", "CSS3", "SQL", "Git", "GitHub"],
   },
   {
+    categoria: "Frameworks",
+    itens: ["Spring Boot", "Spring Security", "React", "Next.js", "Node.js", "FastAPI"],
+  },
+  {
     categoria: "IA & Automação",
     itens: ["n8n", "Claude API", "Google AI Studio", "Agentes de IA", "Automação de Workflows", "Bash", "PowerShell"],
   },
   {
     categoria: "Cloud, Dados & Cibersegurança",
-    itens: ["Supabase", "PostgreSQL", "Linux", "Windows Server", "Redes TCP/IP", "Cibersegurança", "Docker"],
+    itens: ["Supabase", "PostgreSQL", "Linux", "Windows Server", "Redes TCP/IP", "Cibersegurança", "Docker", "Active Directory", "VPN", "CheckPoint"],
   },
 ];
 
@@ -181,6 +185,30 @@ export const projetos: Projeto[] = [
       { label: "Repositório", url: "https://github.com/Varpei/Plataforma-de-Questoes-FREELANCER" },
     ],
   },
+  {
+    nome: "Sistema de Segurança com Reconhecimento Facial",
+    resumo:
+      "Protótipo de segurança que identifica rostos em vídeo e dispara alertas automaticamente.",
+    papel: "Protótipo · projeto pessoal",
+    stack: ["Python", "YOLOv8", "InsightFace", "n8n", "Webhooks"],
+    destaques: [
+      "Detecção facial com YOLOv8 e reconhecimento com InsightFace",
+      "Disparo automático de alertas via webhooks integrados ao n8n",
+    ],
+    repos: [],
+  },
+  {
+    nome: "Bots de Automação",
+    resumo:
+      "Scripts para gerenciar e responder automaticamente mensagens em plataformas de mensageria.",
+    papel: "Automação · projeto pessoal",
+    stack: ["Python", "Selenium", "Requests", "Node.js"],
+    destaques: [
+      "Automação de navegação e envio com Selenium e Requests",
+      "Respostas automáticas em plataformas de mensageria com Node.js",
+    ],
+    repos: [],
+  },
 ];
 
 export const formacao = [
@@ -202,4 +230,6 @@ export const cursos = [
   "ChatGPT: otimizando a qualidade dos resultados - ALURA 2026",
   "Engenharia de Prompt: criando prompts eficazes para IA Generativa - ALURA 2026",
   "Scrum: agilidade em seu projeto - ALURA 2026",
+  "Prompts Assertivos — BootCamp Santander (2024)",
+  "Hackathon: Agentes de Inteligência Artificial — AKCIT Camp (2026)",
 ];
